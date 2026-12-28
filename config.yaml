@@ -1,0 +1,29 @@
+deepseek:
+  api_key: "${DEEPSEEK_API_KEY}"
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-chat"
+  reasoning_model: "deepseek-reasoner"
+
+proxy:
+  provider: "webshare"
+  api_key: "${WEBSHARE_API_KEY}"
+  rotate: true
+
+telegram:
+  bot_token: "${TELEGRAM_BOT_TOKEN}"
+  chat_id: "${TELEGRAM_CHAT_ID}"
+
+burp:
+  api_url: "http://127.0.0.1:9876/mcp"
+  api_key: "${BURP_API_KEY}"
+
+browser:
+  executable: "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"
+  headless: false
+  burp_proxy: "127.0.0.1:8080"
+
+defaults:
+  scope_type: "small"
+  max_duration_hours: 4
+  max_tokens_per_agent: 500000
+  findings_dir: "engagements"

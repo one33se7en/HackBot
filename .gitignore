@@ -1,0 +1,64 @@
+# ---------------------------------------------------------------------------
+# Runtime / engagement data (contains target data, evidence, and credentials)
+# ---------------------------------------------------------------------------
+engagements/
+work/
+evidence/
+output/
+recon/
+global_memory/
+js/
+paths.txt
+
+# ---------------------------------------------------------------------------
+# Internal run notes and exported chat context
+# ---------------------------------------------------------------------------
+CHAT_EXPORT_CONTEXT.md
+SCAN_MONITOR_NOTES_*.md
+SCAN_IMPROVEMENTS.md
+
+# ---------------------------------------------------------------------------
+# Local tooling and secrets
+# ---------------------------------------------------------------------------
+.claude/
+.codex/
+.omp/
+.dsh/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+*_tok.txt
+*credential*
+secrets/
+
+# ---------------------------------------------------------------------------
+# Dead backup copies
+# ---------------------------------------------------------------------------
+hackbot/wildcard_scope.py.bak
+hackbot/wildcard_scope.py.modified
+
+# ---------------------------------------------------------------------------
+# Python caches / packaging
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# OS / editors
+# ---------------------------------------------------------------------------
+.DS_Store
+.vscode/
+.idea/
+*.swp
